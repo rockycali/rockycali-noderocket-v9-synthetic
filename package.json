@@ -1,0 +1,11 @@
+{
+  "name": "noderocket-v9-synthetic",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.0.0",
+  "scripts": {
+    "build": "node --check server.mjs",
+    "start": "node server.mjs"
+  }
+}
